@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**KenyaWaiandt/KenyaWaiandt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+ッ Meu nome é Kenya Lauanda Reinke Waiandt!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim:
+📚 Atualmente estou cursando o Ensino Médio  
+📐 Tenho grande interesse em Ciências Exatas, especialmente Matemática e Programação  
+🎖️ Sou medalhista em olimpíadas científicas, inclusive na OBMEP - Olimpíada Brasileira de Matemática das Escolas Públicas  
+
+📩 waiandtkenya@gmail.com  
+  
+![KenyaWaiandt's Stats](https://github-readme-stats.vercel.app/api?username=KenyaWaiandt&theme=solarized-light&show_icons=true&hide_border=true&count_private=true)
